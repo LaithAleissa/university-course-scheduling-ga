@@ -1,0 +1,25 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local environments and configuration
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+
+# Generated artifacts (reference results are deliberately tracked separately)
+/output/
+/build/
+/dist/
+*.egg-info/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "courses": 20,
+  "hard_violations": 0,
+  "soft_violations": 5,
+  "penalty": 50,
+  "fitness": 0.01961,
+  "generations": 67,
+  "termination_reason": "acceptable_solution_found"
+}
