@@ -1,2 +1,0 @@
-# Plotting dependency; Tkinter is optional and supplied by the Python/OS installation.
-matplotlib==3.10.8

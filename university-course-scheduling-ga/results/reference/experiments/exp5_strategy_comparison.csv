@@ -1,7 +1,0 @@
-Strategy,Best Fitness,Hard Violations,Soft Violations,Generations Run,Runtime(s)
-Tournament selection,0.03226,0,3,150,0.94
-Roulette selection,0.04762,0,2,150,0.98
-One-point crossover,0.04762,0,2,150,1.0
-Two-point crossover,0.03226,0,3,150,0.92
-Random-reassignment mutation,0.03226,0,3,150,1.0
-Swap mutation,0.00763,0,13,150,0.97
